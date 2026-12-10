@@ -1,0 +1,21 @@
+body{
+background-color: lightgreen;
+font-family: white;
+}
+h1{
+color: darkred;
+text-align: center;
+}
+h2{
+color:darkgreen;
+}
+p{
+font-size: 16px;
+color: #333333;}
+ul{
+background-color=darkred;
+padding=15px;}
+th{
+background-color: navy;
+color:white;
+}
